@@ -1,0 +1,54 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+
+    <!-- Cuerpo principal y silueta -->
+    <path
+        android:strokeColor="#343434"
+        android:strokeWidth="20.176"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M84.6,132.9 c16.3,8.7 25.8,16.2 34.1,29.7 c19.7,32 37.8,32.5 58.9,45.7 l65.6,40.9 c11.5,7.2 21.1,10.2 27.5,-1.8 c6.4,-12 0.5,-36.9 -13.1,-51 l-36.3,-37.7 c-8.4,-9.8 -2.7,-16 11.2,-18.3 c37.1,-6.2 45.7,9.9 62.2,38.2 m70.2,20.4 l-39.6,-69.9 c-22.3,-41.4 -62.8,-39.6 -104.6,-44.6 c-26,-3.1 -29.5,-8.8 -72.1,-31.4" />
+
+    <!-- Elemento rectangular/brazo -->
+    <path
+        android:strokeColor="#343434"
+        android:strokeWidth="20.176"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M26.5,132.1 l32.3,17.2 c7.4,3.9 16.6,1.1 20.5,-6.3 l49.7,-93.5 c3.9,-7.3 1.1,-16.6 -6.3,-20.5 l-32.3,-17.2 c-7.4,-3.9 -16.6,-1.1 -20.5,6.3 l-49.7,93.5 c-3.9,7.3 -1.1,16.6 0.3,20.5 z" />
+
+    <!-- Caja/Contenedor inferior -->
+    <path
+        android:strokeColor="#343434"
+        android:strokeWidth="20.176"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M145.4,293.2 h348.1 v187.3 c0,11.8 -9.7,21.5 -21.5,21.5 H166.9 c-11.8,0 -21.5,-9.7 -21.5,-21.5 z" />
+
+    <!-- Detalle circular derecho -->
+    <path
+        android:strokeColor="#343434"
+        android:strokeWidth="20.176"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M271.1,293.2 c-12.5,-10.6 -20.4,-25.3 -22.8,-41 m13.3,-50.8 c19.5,-25.1 54.7,-33.3 83.7,-17.9 c32.4,17.3 44.7,57.6 27.5,90.1 c-4.9,9.2 -12.1,16.7 -20.9,21.8" />
+
+    <!-- Líneas divisorias -->
+    <path
+        android:strokeColor="#343434"
+        android:strokeWidth="20.176"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M299.3,352.5 h194.3 m-348.1,0 h64.1" />
+
+    <!-- Rectángulo flotante -->
+    <path
+        android:strokeColor="#343434"
+        android:strokeWidth="20.176"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M224,59.3 h190.9 v51 H224 z" />
+</vector>

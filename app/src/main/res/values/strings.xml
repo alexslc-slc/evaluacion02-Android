@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Evaluacion02</string>
+    <!-- Strings del Login -->
+    <string name="titulo_login">Iniciar Sesión</string>
+    <string name="label_correo">Correo</string>
+    <string name="hint_correo">name@example.com</string>
+    <string name="label_contrasena">Contraseña</string>
+    <string name="hint_contrasena">••••••••••••</string>
+    <string name="boton_ingresar">INGRESAR</string>
+    <string name="boton_registrar">REGISTRAR</string>
+
+    <!-- Textos para la lista de lugares -->
+    <string name="lugar_mcway_titulo">McWay Falls, Big Sur, California</string>
+    <string name="lugar_mcway_desc_corta">This 80-foot-tall waterfall on the coast of Big Sur in central California that flows year-round from McWay Creek...</string>
+    <string name="lugar_mcway_desc_larga">McWay Falls is an 80-foot-tall (24 m) waterfall on the coast of Big Sur in central California that flows year-round from McWay Creek in Julia Pfeiffer Burns State Park, about 37 miles (60 km) south of Carmel, into the Pacific Ocean. During high tide, it is a tidefall, a waterfall that empties directly into the ocean. The only other tidefall in California is Alamere Falls.</string>
+    <string name="lugar_mcway_desc_extra">The Browns first built a rough redwood cabin on a site at the top of the cliffs opposite McWay Falls. They replaced that in 1940 with a modern two-story home named Waterfall House. The entryway was inlaid with an ornamental brass fish, a gold octopus, and a compass rose. The interior was decorated with fine furnishings and classic paintings.[3][5]</string>
+
+    <string name="lugar_pfeiffer_titulo">Pfeiffer Beach, Big Sur</string>
+    <string name="lugar_pfeiffer_desc_corta">Beautiful purple sand beach...</string>
+
+    <!-- Opciones del menú -->
+    <string name="menu_info">Información</string>
+    <string name="menu_notificaciones">Notificaciones</string>
+    <string name="menu_favoritos">Favoritos</string>
+    <string name="menu_donaciones">Donaciones</string>
+
+    <!-- Strings para activity_perfil.xml -->
+    <string name="perfil_titulo">Mi Perfil</string>
+    <string name="perfil_nombre">Alexander Santillan</string>
+    <string name="perfil_ubicacion">Victor Larco Herrera, Perú</string>
+
+    <!-- Mensajes del sistema -->
+    <string name="msg_compartir">Mira que bonito lugar: McWay Falls</string>
+    <string name="msg_click_item">Click en %1$s</string>
+</resources>

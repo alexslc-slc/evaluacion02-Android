@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Opciones que salen al tocar el icono de usuario -->
+    <item
+        android:id="@+id/menu_info"
+        android:title="@string/menu_info" />
+    <item
+        android:id="@+id/menu_notificaciones"
+        android:title="@string/menu_notificaciones" />
+    <item
+        android:id="@+id/menu_favoritos"
+        android:title="@string/menu_favoritos" />
+    <item
+        android:id="@+id/menu_donaciones"
+        android:title="@string/menu_donaciones" />
+</menu>
